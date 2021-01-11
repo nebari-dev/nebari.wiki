@@ -3,7 +3,8 @@ Welcome to the QHub Wiki!
 # Links
 
 * [Docs](https://qhub.dev/)
-* Release [blog post](https://www.quansight.com/post/announcing-qhub) (Oct, 20)
+* [Release blog post](https://www.quansight.com/post/announcing-qhub) (Oct, 20)
+* [Deploying GPUs with QHub](https://www.quansight.com/post/deploying-gpus-with-qhub) (Dec, 20)
 
 # Presentations
 * JupyterCon - Introducing QHub (Nov, 20)
